@@ -1,0 +1,194 @@
+.main {
+  font-family: sans-serif;
+  background-color: #0a0f2c;
+  color: white;
+}
+
+.hero {
+  background-color: #0056d2;
+  text-align: center;
+  padding: 80px 20px;
+}
+.logo {
+  width: 100px;
+  margin-bottom: 20px;
+  transition: transform 0.3s;
+}
+
+.logo:hover {
+  transform: scale(1.1);
+}
+.logoSmall {
+  width: 80px;
+  margin: 20px auto;
+  display: block;
+  transition: transform 0.3s;
+}
+
+.logoSmall:hover {
+  transform: rotate(5deg);
+}
+
+.title {
+  font-size: 32px;
+  font-weight: bold;
+}
+.highlight {
+  color: #99ccff;
+}
+.button {
+  margin-top: 20px;
+  padding: 10px 16px;
+  border: 1px solid white;
+  background: none;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+.button:hover {
+  background-color: white;
+  color: black;
+}
+
+.sectionBlue {
+  background-color: #003399;
+  padding: 60px 20px;
+}
+.sectionDark {
+  background-color: #0a0f2c;
+  padding: 60px 20px;
+}
+
+.heading,
+.sectionHeading {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 24px;
+}
+.headingCenter {
+  text-align: center;
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 32px;
+}
+.programmerFull {
+  width: 100%;
+  max-width: 720px;
+  display: block;
+  margin: 0 auto 30px auto;
+  transition: transform 0.3s;
+}
+.programmerFull:hover {
+  transform: scale(1.02);
+}
+.sectionText {
+  max-width: 800px;
+  margin: 0 auto;
+  font-size: 16px;
+  line-height: 1.7;
+}
+.sectionText ul {
+  margin-top: 10px;
+  margin-bottom: 20px;
+  padding-left: 20px;
+}
+.sectionText li {
+  margin-bottom: 8px;
+}
+
+.grid {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+@media (min-width: 768px) {
+  .grid {
+    flex-direction: row;
+    align-items: center;
+  }
+}
+
+.cardGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 24px;
+  text-align: center;
+}
+.card {
+  transition: transform 0.3s;
+}
+.card:hover {
+  transform: scale(1.05);
+}
+.imageSmall {
+  width: 120px;
+  margin-bottom: 10px;
+}
+
+@media (min-width: 768px) {
+  .imageSmall {
+    width: 120px;
+  }
+}
+
+.imageMedium {
+  width: 200px;
+  margin: 0 auto;
+  transition: transform 0.3s;
+}
+.imageMedium:hover {
+  transform: scale(1.05);
+}
+
+.form {
+  max-width: 600px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.form input,
+.form textarea {
+  padding: 10px;
+  border-radius: 4px;
+  border: none;
+  font-size: 16px;
+}
+.form button {
+  padding: 10px;
+  background-color: white;
+  color: #003399;
+  font-weight: bold;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.form button:hover {
+  background-color: #dbe4ff;
+}
+
+.testimoniGrid {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+.testimoniCard {
+  background-color: #132040;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+  transition: transform 0.3s;
+}
+.testimoniCard:hover {
+  transform: scale(1.02);
+}
+
+.footer {
+  background-color: black;
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+}
